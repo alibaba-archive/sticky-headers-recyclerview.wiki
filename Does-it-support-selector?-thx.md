@@ -1,1 +1,1 @@
-Welcome to the sticky-headers-recyclerview wiki!
+Editing Does it support selector? thx
